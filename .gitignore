@@ -1,0 +1,30 @@
+# Binaries
+currency
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Go specific
+/bin/
+/dist/
+/go.mod
+/go.sum
+
+# Environment files (CRITICAL!)
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
